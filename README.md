@@ -2,7 +2,9 @@
 
 **V1.0 Alpha　·　Windows 11 x64　·　中文界面**
 
-一套可收起的原生 3D 桌面工作台。把常用应用、文件夹、运行窗口和计时工具放在档案卡片旁。按 **Ctrl + Alt + 空格** 切换窗口，点右上角减号返回 Windows。
+本项目从 **Uranium** 在 Steam 创意工坊发布的 [《Rhine Lab · 莱茵生命交互桌面 | Interactive Desktop》](https://steamcommunity.com/sharedfiles/filedetails/?id=3799142774) 改编而来。感谢原作和上游工程 [LBEILC/RhineLabWallpaper](https://github.com/LBEILC/RhineLabWallpaper) 的贡献者。玻璃档案阵列和日常工具来自原作，我们在此基础上开发了独立运行的 Windows 工作台。[灵感来源、资源署名与改动对照](CREDITS.md)
+
+把常用应用、文件夹、运行窗口和计时工具放在档案卡片旁。按 **Ctrl + Alt + 空格** 切换窗口，点右上角减号返回 Windows。
 
 [**下载一键安装程序**](https://github.com/KaiserXu666/Rhine-Workbench/releases/download/v1.0.0-alpha/Rhine-Workbench-1.0.0-alpha-Setup-x64.exe)　 ·　[便携版](https://github.com/KaiserXu666/Rhine-Workbench/releases/download/v1.0.0-alpha/Rhine-Workbench-1.0.0-alpha-Portable-x64.zip)　 ·　[完整更新报告](CHANGELOG.md)　 ·　[反馈问题](https://github.com/KaiserXu666/Rhine-Workbench/issues)
 

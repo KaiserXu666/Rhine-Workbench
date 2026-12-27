@@ -1,6 +1,16 @@
 莱茵工作台   /   Rhine Workbench     V1.0 Alpha
 Windows 11 x64  ·  .NET Framework 4.8  ·  支持 DirectX 12 的硬件显卡
 
+原作与致谢
+
+本版改编自 Uranium 在 Wallpaper Engine 创意工坊发布的《Rhine Lab · 莱茵生命交互桌面 | Interactive Desktop》。
+https://steamcommunity.com/sharedfiles/filedetails/?id=3799142774
+上游壁纸工程 LBEILC/RhineLabWallpaper
+https://github.com/LBEILC/RhineLabWallpaper
+
+原作已有档案卡、时间、事项、日程、专注计时与明暗主题。本版沿用档案文本，重建模型并混合上游配乐的三个声部，新增 Windows 应用管理、窗口切换、托盘和桌面恢复。V1.0 Alpha 是独立改编版的版本号。完整署名和改动对照请见
+https://github.com/KaiserXu666/Rhine-Workbench/blob/main/CREDITS.md
+
 01  第一次使用
 
 安装版从开始菜单搜索“莱茵工作台”。便携版请完整解压，双击 RhineNative.exe。保留所有 DLL 和 assets 目录。RhineStart.exe 供登录启动器使用。

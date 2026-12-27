@@ -2,7 +2,21 @@
 
 **Rhine Workbench · Windows 11 x64 · 首次公开预发行**
 
-最初，桌面上只有一组会随手势翻动的档案卡片。现在，用户可以从卡片旁边打开应用、整理文件夹、切换窗口、查看托盘，再用右上角的减号回到 Windows。V1.0 Alpha 将这段开发历程整理成首个可独立安装的版本，基于内部 16.8 分支构建。
+V1.0 Alpha 是莱茵工作台的第一个公开预发行版，基于内部 16.8 分支构建。原作已经把档案浏览和日常工具放在同一张交互壁纸上。这次改编让人可以直接在工作台启动应用、切换窗口和操作系统托盘，再用右上角的减号回到 Windows。
+
+## 00　灵感来源与原作对照
+
+本项目的起点是 **Uranium** 在 Steam 创意工坊发布的 [《Rhine Lab · 莱茵生命交互桌面 | Interactive Desktop》](https://steamcommunity.com/sharedfiles/filedetails/?id=3799142774)（项目编号 3799142774）。上游壁纸工程为 [LBEILC/RhineLabWallpaper](https://github.com/LBEILC/RhineLabWallpaper)，由 [RhineLabUI](https://github.com/LBEILC/RhineLabUI) 的壁纸分支演进而来。上游注明视觉参考为《明日方舟》特别映像[《莱茵生命：访问》](https://www.bilibili.com/video/BV1rr4y1b7sz/)。感谢原作创作者和项目贡献者。
+
+| 范围 | Wallpaper Engine 原作 | V1.0 Alpha 的改动 |
+| --- | --- | --- |
+| 日常工作台 | 时间、事项、日程与专注计时 | 增加应用库、文件夹分组、快捷入口及运行窗口切换 |
+| 交互与外观 | 玻璃档案阵列、开场动效与明暗主题 | 重新编排登录与解锁开场，加入系统主题同步、托盘和收起恢复 |
+| 运行环境 | 由 Wallpaper Engine 加载的 Web 壁纸 | 改用原生渲染与系统合成，提供独立安装版和便携版 |
+
+**实际沿用的内容。** 随包保留原组件 40 份档案的中英文文本，当前阅读界面显示中文。三档网格与烘焙贴图以上游 GLB 模型为基础制作。配乐沿用上游《观测室》的三个声部，构建时离线混音。
+
+**署名与版本。** Copyright (c) 2026 LBEILC。随包保留上游 MIT 许可原文。模型、图像与第三方内容的权利范围见[上游许可说明](https://github.com/LBEILC/RhineLabWallpaper/blob/6419d4c946b32ced6d6ea0401d983ff83f552f2e/README.md#开源许可)。Rhine Workbench 独立维护，版本号只适用于本项目。[完整来源及改编说明](https://github.com/KaiserXu666/Rhine-Workbench/blob/main/CREDITS.md)
 
 ## 01　工作台如何使用
 
@@ -16,7 +30,7 @@
 
 ## 02　从交互壁纸到原生程序
 
-下表中的数字是内部开发编号。旧版本的实验功能和运行环境没有一起装入 Alpha。
+下表中的数字是 Rhine Workbench 内部开发编号，与创意工坊原作的更新记录分开。旧版本的实验功能和运行环境没有一起装入 Alpha。
 
 | 阶段 | 主要变化 |
 | --- | --- |
