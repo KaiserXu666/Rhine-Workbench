@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 486" width="1040" height="486" role="img" aria-labelledby="title desc">
+<title id="title">工坊原作与 V1.0 Alpha 的平均功率对照</title>
+<desc id="desc">CPU 封装与 GPU 板卡功率之和。三组测试的目标上限均为每秒 60 帧。</desc>
+<rect width="1040" height="486" fill="#f4f6f2" rx="14"/>
+<g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" fill="#1a3432">
+<text x="32" y="48" font-size="24" font-weight="700">CPU 封装与 GPU 板卡合计功率</text>
+<g font-size="20"><rect x="605" y="30" width="22" height="16" fill="#9f592b"/><text x="637" y="46">工坊原作</text>
+<rect x="779" y="30" width="22" height="16" fill="#00735e"/><text x="811" y="46">V1.0 Alpha</text></g>
+<path d="M32 72H1008 M32 184H1008 M32 296H1008 M32 408H1008" stroke="#cbd5ce"/>
+<g stroke="#dbe2dc"><path d="M246 76V404M406 76V404M566 76V404M726 76V404"/></g>
+<text x="32" y="122" font-size="23" font-weight="700">接近相同帧率</text><text x="32" y="150" font-size="18" fill="#465c57">1600 × 1000 · 拖动</text>
+<rect x="246" y="99" width="413.68" height="23" rx="3" fill="#9f592b"/><text x="671.68" y="118" font-size="20" font-weight="600">51.71 W</text>
+<rect x="246" y="134" width="177.99" height="23" rx="3" fill="#00735e"/><text x="435.99" y="153" font-size="20" font-weight="600">22.25 W</text>
+<text x="1006" y="137" text-anchor="end" font-size="28" fill="#00624e" font-weight="700">−57.0%</text>
+<text x="32" y="234" font-size="23" font-weight="700">静置</text><text x="32" y="262" font-size="18" fill="#465c57">2560 × 1600</text>
+<rect x="246" y="211" width="418.19" height="23" rx="3" fill="#9f592b"/><text x="676.19" y="230" font-size="20" font-weight="600">52.27 W</text>
+<rect x="246" y="246" width="150.13" height="23" rx="3" fill="#00735e"/><text x="408.13" y="265" font-size="20" font-weight="600">18.77 W</text>
+<text x="1006" y="249" text-anchor="end" font-size="28" fill="#00624e" font-weight="700">−64.1%</text>
+<text x="32" y="346" font-size="23" font-weight="700">连续拖动</text><text x="32" y="374" font-size="18" fill="#465c57">2560 × 1600</text>
+<rect x="246" y="323" width="476.32" height="23" rx="3" fill="#9f592b"/><text x="734.32" y="342" font-size="20" font-weight="600">59.54 W</text>
+<rect x="246" y="358" width="194.45" height="23" rx="3" fill="#00735e"/><text x="452.45" y="377" font-size="20" font-weight="600">24.31 W</text>
+<text x="1006" y="361" text-anchor="end" font-size="28" fill="#00624e" font-weight="700">−59.2%</text>
+<text x="32" y="452" font-size="19" fill="#465c57">同机接电 · 每秒 60 帧上限 · 可见窗口测试</text><text text-anchor="end" x="1006" y="452" font-size="18" fill="#465c57">i7-14650HX  /  RTX 5060 Laptop GPU</text></g></svg>
