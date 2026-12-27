@@ -4,9 +4,11 @@
 
 在三维档案卡旁启动应用、整理文件夹、切换窗口。点右上角减号即可收起工作台，回到 Windows。
 
-[**一键安装**](https://github.com/KaiserXu666/Rhine-Workbench/releases/download/v1.0.0-alpha/Rhine-Workbench-1.0.0-alpha-Setup-x64.exe)　·　[便携版](https://github.com/KaiserXu666/Rhine-Workbench/releases/download/v1.0.0-alpha/Rhine-Workbench-1.0.0-alpha-Portable-x64.zip)　·　[全部下载](https://github.com/KaiserXu666/Rhine-Workbench/releases/tag/v1.0.0-alpha)　·　[对比原作，查看完整改进](CHANGELOG.md)
+[**一键安装**](https://github.com/KaiserXu666/Rhine-Workbench/releases/download/v1.0.0-alpha/Rhine-Workbench-1.0.0-alpha-Setup-x64.exe)　·　[便携版](https://github.com/KaiserXu666/Rhine-Workbench/releases/download/v1.0.0-alpha/Rhine-Workbench-1.0.0-alpha-Portable-x64.zip)　·　[全部下载](https://github.com/KaiserXu666/Rhine-Workbench/releases/tag/v1.0.0-alpha)　·　[功能对照](CHANGELOG.md)　·　[性能实测](PERFORMANCE.md)
 
 改编自 **Uranium** 的[《Rhine Lab · 莱茵生命交互桌面》](https://steamcommunity.com/sharedfiles/filedetails/?id=3799142774)。感谢上游项目 [LBEILC/RhineLabWallpaper](https://github.com/LBEILC/RhineLabWallpaper)。[原作署名与许可](CREDITS.md)
+
+> **同机对照**　两边都接近每秒 60 帧时，Alpha 连续拖动的 CPU 封装与 GPU 板卡合计功率从原作的 51.71 W 降至 **22.25 W，降低 57.0%**。测试使用 RTX 5060 Laptop GPU，画面为 1600 × 1000。[测试条件与数据](PERFORMANCE.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/night.png">
@@ -14,6 +16,15 @@
 </picture>
 
 [明亮模式](images/day.png) · [暗色模式](images/night.png)　截图使用示例应用。
+
+<details>
+<summary><b>查看功耗对比图</b>　2560 × 1600 下，静置降低 64.1%，持续拖动降低 59.2%</summary>
+
+![工坊原作和 Alpha 的平均功率。两边均设每秒 60 帧上限，静置时从 52.27 W 降至 18.77 W，拖动时从 59.54 W 降至 24.31 W。](images/power.svg)
+
+两边均设每秒 60 帧上限。持续拖动时，原作平均每秒更新 45.3 帧，Alpha 达到 60.0 帧。以上为可见窗口的单机测试，未测完整桌面接管或整机续航。[查看 90 和 180 帧档表现](PERFORMANCE.md) · [下载实测报告与 CSV](https://github.com/KaiserXu666/Rhine-Workbench/releases/download/v1.0.0-alpha/Rhine-Workbench-1.0.0-alpha-Benchmark.zip)
+
+</details>
 
 ## 开始使用
 
