@@ -20,11 +20,13 @@ https://github.com/LBEILC/RhineLabWallpaper/blob/6419d4c946b32ced6d6ea0401d983ff
 
 本版沿用原组件的 40 份中英文档案文本。卡片网格和贴图由上游档案卡 GLB 模型重建与烘焙。配乐《观测室》沿用上游自行编配的三个声部，本版进行离线混音和播放接入。未随包分发影片采样短音、原始 GLB、旧网页运行组件或字体文件。Windows 与应用图标在用户设备上获取。
 
-V1.0 Alpha 由 Rhine Workbench 独立维护。原作提供档案展示、日常工具、开场和明暗主题。本版增加 Windows 应用管理与窗口切换，重构原生渲染、登录交接和桌面恢复流程。项目为非官方同人作品，与上游和《明日方舟》官方均无隶属关系。原作名称、标志、角色、设定、影片和视觉设计等权利归各自权利人。
+V1.0 Alpha 由 Rhine Workbench 独立维护。项目为非官方同人作品，与上游和《明日方舟》官方均无隶属关系。原作名称、标志、角色、设定、影片和视觉设计等权利归各自权利人。
 
-Rhine Workbench is an independently maintained adaptation of the Wallpaper Engine item credited to Uranium on Steam. It retains the upstream archive texts, rebuilds the card geometry and textures from the upstream model, and mixes the three existing Observatory music layers offline. Windows app launching, window switching, desktop handoff and the native renderer are changes in this adaptation.
+Rhine Workbench is an independently maintained adaptation of the Wallpaper Engine item credited to Uranium on Steam. It retains the upstream archive texts, rebuilds the card geometry and textures from the upstream model, and mixes the three existing Observatory music layers offline.
 
 The accompanying MIT license preserves the upstream notice for the material it covers. Do not assume that it grants rights to all models, artwork or third-party material. Arknights and related names, designs and settings belong to their respective owners. This is an unofficial fan work. The Windows installer is built with NSIS. See NSIS-LICENSE.txt for its notices.
 
-完整说明  /  Attribution and changes
+来源与许可  /  Credits and licenses
 https://github.com/KaiserXu666/Rhine-Workbench/blob/main/CREDITS.md
+改进对照  /  Changes
+https://github.com/KaiserXu666/Rhine-Workbench/blob/main/CHANGELOG.md
