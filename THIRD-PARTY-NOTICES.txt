@@ -1,0 +1,9 @@
+Rhine Workbench  /  莱茵工作台    ·    V1.0 Alpha
+
+本项目为非官方同人桌面工具，与《明日方舟》及其权利方无官方关联。相关名称、设定、标志及其他受保护元素的权利归相应权利人。中英文档案来自上游项目的同人改编。授权范围以原始许可及权利人为准。
+
+The application adapts Rhine Lab · Interactive Desktop, copyright (c) 2026 LBEILC. Its MIT notice is reproduced in assets/LICENSE. The archive texts are fan adaptations. Arknights characters, names and setting belong to their respective owners. This is an unofficial fan work with no official affiliation.
+
+卡片模型与烘焙贴图由上游项目提供的档案卡模型重建。随包的《观测室》为项目提供的三个原创声部的离线预混。此包不包含原影片采样短音、旧版网页组件或字体文件。应用和窗口图标在用户本机获取。Windows 与 DirectX 名称归其各自权利人。
+
+This distribution includes the compiled application and runtime assets. The upstream MIT notice covers its respective materials. No broader license for unrelated third-party works is implied. The Windows installer is built with NSIS. See NSIS-LICENSE.txt for its notices.
