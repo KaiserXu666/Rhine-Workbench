@@ -1,32 +1,23 @@
-Rhine Workbench  /  莱茵工作台    ·    V1.0 Alpha
+﻿Rhine Workbench  /  莱茵工作台    ·    V1.0.0 Gamma
 
 原作与改编来源  /  Original work and credits
 
-Wallpaper Engine · Rhine Lab · 莱茵生命交互桌面 | Interactive Desktop
-Steam Workshop · Uranium · 3799142774
+Steam 创意工坊原作　Uranium · Rhine Lab · 莱茵生命交互桌面 · 3799142774
 https://steamcommunity.com/sharedfiles/filedetails/?id=3799142774
 
-上游壁纸工程  /  Upstream wallpaper project
+上游工程　LBEILC/RhineLabWallpaper
 https://github.com/LBEILC/RhineLabWallpaper
-原网页工程  /  Earlier web project
 https://github.com/LBEILC/RhineLabUI
-上游列出的视觉参考  /  Visual reference credited by the upstream project
-《明日方舟》特别映像《莱茵生命：访问》
-https://www.bilibili.com/video/BV1rr4y1b7sz/
 
 Copyright (c) 2026 LBEILC
-上游 MIT 许可证全文随包保存在 assets/LICENSE。上游对代码、建模脚本、技术文档与非代码素材分别说明许可范围，参见
+上游 MIT 许可全文保存在 assets/LICENSE。上游对代码与非代码素材的说明见
 https://github.com/LBEILC/RhineLabWallpaper/blob/6419d4c946b32ced6d6ea0401d983ff83f552f2e/README.md#开源许可
 
-本版沿用原组件的 40 份中英文档案文本。卡片网格和贴图由上游档案卡 GLB 模型重建与烘焙。配乐《观测室》沿用上游自行编配的三个声部，本版进行离线混音和播放接入。未随包分发影片采样短音、原始 GLB、旧网页运行组件或字体文件。Windows 与应用图标在用户设备上获取。
+Gamma 以用户设备上的文件与目录替代早期内置档案。档案卡网格与贴图从上游卡片模型重建并烘焙。配乐《观测室》沿用原项目提供的三个原创声部的离线预混。未随包发布原片采样短音、原始 GLB、旧网页运行组件或系统字体。应用图标在用户设备上获取。
+视觉与交互另参考 Smooth、Video Shotcraft 与 Apple Design Skill。
 
-V1.0 Alpha 由 Rhine Workbench 独立维护。项目为非官方同人作品，与上游和《明日方舟》官方均无隶属关系。原作名称、标志、角色、设定、影片和视觉设计等权利归各自权利人。
+Rhine Workbench 是独立维护的非官方同人桌面工具。与上游和《明日方舟》官方均无隶属关系。相关名称、标志、设定、影片及其他素材的权利归各自权利人。
 
-Rhine Workbench is an independently maintained adaptation of the Wallpaper Engine item credited to Uranium on Steam. It retains the upstream archive texts, rebuilds the card geometry and textures from the upstream model, and mixes the three existing Observatory music layers offline.
+This unofficial Windows desktop application adapts the Workshop item credited to Uranium and the LBEILC wallpaper project. It uses the original card model as the basis for baked assets and the supplied Observatory audio mix. Files shown in the workbench come from the user's computer. The upstream MIT license applies to its covered materials. No broader license is implied for other artwork, third-party content or the compiled application. The installer includes NSIS notices in NSIS-LICENSE.txt.
 
-The accompanying MIT license preserves the upstream notice for the material it covers. Do not assume that it grants rights to all models, artwork or third-party material. Arknights and related names, designs and settings belong to their respective owners. This is an unofficial fan work. The Windows installer is built with NSIS. See NSIS-LICENSE.txt for its notices.
-
-来源与许可  /  Credits and licenses
 https://github.com/KaiserXu666/Rhine-Workbench/blob/main/CREDITS.md
-改进对照  /  Changes
-https://github.com/KaiserXu666/Rhine-Workbench/blob/main/CHANGELOG.md

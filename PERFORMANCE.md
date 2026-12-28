@@ -4,7 +4,7 @@
 
 本文的功率为 **CPU 封装与 GPU 板卡的合计读数**，包含后台负载。帧率取自引擎内部的场景更新统计。对照双方为 [Uranium 的 Steam 工坊原作](https://steamcommunity.com/sharedfiles/filedetails/?id=3799142774) 与 Alpha 发布组件的可见预览窗口。
 
-[下载离线报告与四份 CSV](https://github.com/KaiserXu666/Rhine-Workbench/releases/download/v1.0.0-alpha/Rhine-Workbench-1.0.0-alpha-Benchmark.zip) · [查看功能改进](CHANGELOG.md) · [返回首页](README.md)
+[下载离线报告与四份 CSV](https://github.com/KaiserXu666/Rhine-Workbench/releases/download/v1.0.0-alpha/Rhine-Workbench-1.0.0-alpha-Benchmark.zip) · [查看功能改进](ALPHA.md) · [返回首页](README.md)
 
 ![原作与 Alpha 合计功率对比。接近每秒 60 帧拖动时为 51.71 和 22.25 W，高分辨率静置时为 52.27 和 18.77 W，高分辨率连续拖动时为 59.54 和 24.31 W。](images/power.svg)
 

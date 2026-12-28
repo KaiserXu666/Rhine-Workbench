@@ -1,40 +1,21 @@
-莱茵工作台 V1.0 Alpha  ·  Windows 11 x64
+莱茵工作台　V1.0.0 Gamma
+Windows 11 x64　·　DirectX 12　·　DirectComposition
 
-改编自 Uranium 的《Rhine Lab · 莱茵生命交互桌面》
-https://steamcommunity.com/sharedfiles/filedetails/?id=3799142774
-上游项目 https://github.com/LBEILC/RhineLabWallpaper
-完整署名 https://github.com/KaiserXu666/Rhine-Workbench/blob/main/CREDITS.md
+从开始菜单的「莱茵工作台 · Rhine Workbench」文件夹进入。正式版会接管桌面和任务栏。
+「窗口预览」可先在普通窗口中试用。文件管理会操作真实文件，首次体验请使用测试目录。
+「静默驻留托盘」仅启动托盘，单击托盘图标打开工作台。收起窗口后，工作台继续在托盘等待。
+完全退出请右键单击托盘图标，选择「退出工作台」。升级和卸载前请先退出。
 
-安装与试用
+文件与交互
+在中央抽出档案后，↑ ↓ 切换文件，← 展开分支，→ 将右侧资料框放大查看内容。
+在分支中，← 继续进入，→ 返回父级，空格打开内容。内容页内 ↑ ↓ 翻页，→ 或 Esc 收起。
+Ctrl + E 进入文件管理面板。Ctrl + Alt + 空格呼出切换面板。
 
-安装版从开始菜单启动。想先看效果，取消“安装后打开工作台”，再选择“窗口预览”。
-便携版完整解压后运行 RhineNative.exe。预览用 RhineNative.exe --preview。
-需 .NET Framework 4.8 和 DirectX 12 显卡。两种发行方式共享设置，请一次只运行一份。
+登录与恢复
+安装时的登录启动与桌面底图同步均为可选项。升级保留原有设置。登录和密码验证仍由 Windows 完成。
+如曾使用便携版，请先在便携版关闭登录启动并退出，再启用安装版的登录启动。
+Ctrl + Alt + F11 可紧急恢复系统任务栏。退出后，也可从开始菜单选择「恢复 Windows 桌面」。
+可从 Windows 的「设置 → 应用 → 已安装的应用」中卸载。个人设置、文件历史和恢复资料保留在本机。
 
-常用操作
-
-Enter                     快进开场
-Ctrl + K                  打开应用库，输入名称搜索
-Ctrl + Alt + 空格         切换窗口或唤回工作台
-Esc                       关闭面板或收起工作台
-Ctrl + Alt + F11          恢复并保留 Windows 任务栏
-F1                        设置事项、计时与渲染档位
-Alt + F4                  在工作台中退出
-
-左侧“更换”可替换四个常用入口。拖动图标调整顺序或分组，不会移动磁盘文件。
-顶部上箭头展开系统托盘。扬声器图标上滚轮调音量，中键切换静音。
-
-系统改动与恢复
-
-正式运行会临时接管任务栏。明暗按钮同步 Windows 主题与跟随系统的应用。
-登录自启和底图同步默认关闭。自启优先使用当前用户登录任务，必要时回退到启动文件夹。
-同步底图适用于单屏静态壁纸，先在本机备份。收起或退出后恢复原图和图标显示状态。
-点右上角减号返回 Windows。若窗口挡住桌面，可按 Win + D。
-若工作台和守护进程已同时退出，开始菜单中选择“恢复 Windows 桌面”，或运行 RhineNative.exe --release-windows。
-
-卸载与反馈
-
-安装版先退出，再从 Windows“已安装的应用”卸载。便携版先关闭自启，退出后再移走目录。
-程序保留 %LOCALAPPDATA%\RhineDesk 中的配置及备份，已选的 Windows 主题也会保留。
-反馈请附复现步骤和设备信息，提交前移除个人信息。
-https://github.com/KaiserXu666/Rhine-Workbench/issues
+授权与来源见 THIRD-PARTY-NOTICES.txt、assets\LICENSE 和 NSIS-LICENSE.txt。
+https://github.com/KaiserXu666/Rhine-Workbench
